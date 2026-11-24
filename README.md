@@ -2,7 +2,21 @@
 
 Forecasting Pittsburgh's 311 service requests (potholes, trash, streetlights and more) and measuring how long the City takes to resolve them, neighborhood by neighborhood, using the City's public data.
 
-A Heinz AI Club (HAIC) project, November 2026 to April 2027.
+A Heinz AI Club (HAIC) project. Planning starts now; the work runs January to April 2027.
+
+## Where we are now
+
+This semester is relaxed. Use it to meet your teammates, get to know each other, and plan. Planning is enough. Real work starts next semester, and your sub-team may start over winter break if you want to. The whole project finishes in the spring semester, so the schedule below is compact.
+
+## Timeline
+
+| When | What happens |
+| --- | --- |
+| Now to early January | Meet your teammates and plan. No building required. Optional: read `docs/DATA.md` |
+| January | Download and clean the data. Build the category map. Sub-team B starts on neighborhood boundaries |
+| February | First forecasts and resolution times in `outputs/`. The dashboard is built on the sample files |
+| March | The dashboard reads the real files. First draft of the equity memo |
+| April | Final dashboard and equity memo, presented at the showcase |
 
 ## What we deliver
 
